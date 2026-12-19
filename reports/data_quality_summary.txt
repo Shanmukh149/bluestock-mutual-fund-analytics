@@ -1,0 +1,9 @@
+Day 1 Data Quality Summary
+--------------------------
+Total raw CSV files loaded: 10
+Total schemes in fund_master: 40
+Total rows in nav_history: 46000
+AMFI codes in fund_master: 40
+AMFI codes in nav_history: 40
+Codes missing in nav_history: 0
+All AMFI codes in fund_master exist in nav_history.
